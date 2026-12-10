@@ -18,6 +18,14 @@
     "@angular-devkit/core" "22.3.0"
     rxjs "7.8.2"
 
+"@angular-devkit/architect@0.2203.1":
+  version "0.2203.1"
+  resolved "https://registry.yarnpkg.com/@angular-devkit/architect/-/architect-0.2203.1.tgz#fb50c932e42995fd0743791479a6c71072d6156a"
+  integrity sha512-UJKHGhVD8e87Vyw/aJm4G0w4oaYvYtcLMIAMRuxBVNTueIDC0KepFytfNEEeg9bOtj6HKNNM4ea80fgGOqe0Jw==
+  dependencies:
+    "@angular-devkit/core" "22.3.1"
+    rxjs "7.8.2"
+
 "@angular-devkit/architect@>= 0.2100.0 < 0.2200.0":
   version "0.2102.31"
   resolved "https://registry.yarnpkg.com/@angular-devkit/architect/-/architect-0.2102.31.tgz#b1984cbc20ea1761a287627f7a51632e2b74159e"
@@ -118,12 +126,24 @@
     rxjs "7.8.2"
     source-map "0.8.0"
 
-"@angular-devkit/schematics@22.3.0":
-  version "22.3.0"
-  resolved "https://registry.yarnpkg.com/@angular-devkit/schematics/-/schematics-22.3.0.tgz#aafda06ec4aa7b5fd82f3723d7f7458589e68bfb"
-  integrity sha512-+g8v7Kh6GMirUslVz1cumWkVMJ22Zr0Id1SkE6DOK3fsvqi8WeyTXe+Lh/m365lrBsPjBES+FAjjroZFvpmz+A==
+"@angular-devkit/core@22.3.1":
+  version "22.3.1"
+  resolved "https://registry.yarnpkg.com/@angular-devkit/core/-/core-22.3.1.tgz#c40bd8e9668eb331d496852dd13de0c9463979f4"
+  integrity sha512-nbXhCVqFN2JP7tcnZVLHIK9g3/Li6URCmegTzwO7TgW9IzMq9afH2zqOQ2fZDRH4eBr5VVgI+SxlmTOCKz0QFA==
   dependencies:
-    "@angular-devkit/core" "22.3.0"
+    ajv "8.20.0"
+    ajv-formats "3.0.1"
+    jsonc-parser "3.3.1"
+    picomatch "4.0.7"
+    rxjs "7.8.2"
+    source-map "0.8.0"
+
+"@angular-devkit/schematics@22.3.1":
+  version "22.3.1"
+  resolved "https://registry.yarnpkg.com/@angular-devkit/schematics/-/schematics-22.3.1.tgz#5b574d46ffe870fedea2bf624de3b75e2e1aaefe"
+  integrity sha512-9v05yHYpYJirxkDi82CLQztRj7OxX6iiUoisAtQaec0ROGlgMJJb6Wr7WcVH87MCAqIGEdDJQyF6DmwAjbgAIw==
+  dependencies:
+    "@angular-devkit/core" "22.3.1"
     jsonc-parser "3.3.1"
     magic-string "1.4.5"
     ora "10.0.0"
@@ -244,18 +264,18 @@
     "@oxc-parser/binding-wasm32-wasi" "0.158.0"
     lmdb "3.5.9"
 
-"@angular/cli@~22.3.0":
-  version "22.3.0"
-  resolved "https://registry.yarnpkg.com/@angular/cli/-/cli-22.3.0.tgz#8971fb1bbe2a92dec04f0392db6009eb7d89f9a0"
-  integrity sha512-3nKo+5JvcMTJTI472WGV66x+rAgU5pTdbjJYgGT8CWi+7QCwhu5DCqNP8aWpfW4PcJeaRVul+P9yyLZfynT/ag==
+"@angular/cli@~22.3.1":
+  version "22.3.1"
+  resolved "https://registry.yarnpkg.com/@angular/cli/-/cli-22.3.1.tgz#d6229292a7de54ba2e07145365a4540aa9d09b65"
+  integrity sha512-0mNxfP20K/tLJOOoL54dVczc1FTbK5fEct8LIDhNhZUGNs3S6vVPQa+7mFV/C4LZ0wBmuPYNyX2joHbEzGrd2Q==
   dependencies:
-    "@angular-devkit/architect" "0.2203.0"
-    "@angular-devkit/core" "22.3.0"
-    "@angular-devkit/schematics" "22.3.0"
+    "@angular-devkit/architect" "0.2203.1"
+    "@angular-devkit/core" "22.3.1"
+    "@angular-devkit/schematics" "22.3.1"
     "@inquirer/prompts" "8.8.0"
     "@listr2/prompt-adapter-inquirer" "4.3.4"
     "@modelcontextprotocol/server" "2.4.0"
-    "@schematics/angular" "22.3.0"
+    "@schematics/angular" "22.3.1"
     jsonc-parser "3.3.1"
     listr2 "11.4.1"
     npm-package-arg "14.0.0"
@@ -3197,13 +3217,13 @@
   resolved "https://registry.yarnpkg.com/@rtsao/scc/-/scc-1.1.0.tgz#927dd2fae9bc3361403ac2c7a00c32ddce9ad7e8"
   integrity sha512-zt6OdqaDoOnJ1ZYsCYGt9YmWzDXl4vQdKTyJev62gFhRGKdx7mcT54V9KIjg+d2wi9EXsPvAPKe7i7WjfVWB8g==
 
-"@schematics/angular@22.3.0":
-  version "22.3.0"
-  resolved "https://registry.yarnpkg.com/@schematics/angular/-/angular-22.3.0.tgz#9f84529e7df0a1579229b9c65837ae38ec0c339b"
-  integrity sha512-SqnAJfBfDHuoUMDrhMIpkIYQiDI8mgJuQC8YcEzynbWG+eIsmuS17CgYKj69J7o/9ndEQU9lIi9nAEOYDlLVKQ==
+"@schematics/angular@22.3.1":
+  version "22.3.1"
+  resolved "https://registry.yarnpkg.com/@schematics/angular/-/angular-22.3.1.tgz#181abe42ac4b57945b79b07cfe20fb42b50e5a6e"
+  integrity sha512-HGOsi3ymbp3Dzc/8YrKl547uK1VAa8EPj1hzd9FFS2lnVU12dtFqaGONC00aOXxfiLU+veFJfgTxMwT8nbNP5A==
   dependencies:
-    "@angular-devkit/core" "22.3.0"
-    "@angular-devkit/schematics" "22.3.0"
+    "@angular-devkit/core" "22.3.1"
+    "@angular-devkit/schematics" "22.3.1"
     jsonc-parser "3.3.1"
     oxc-parser "0.158.0"
     typescript "6.0.3"
